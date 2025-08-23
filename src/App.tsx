@@ -214,7 +214,7 @@ console.log(tokens, "tokens")
         </div>
 
         <div className="mt-10 text-center text-xs text-zinc-500 dark:text-zinc-400">
-          <p>Built by Bhavesh Chandrakar.</p>
+          <p>Built by <a className="hover:underline hover:text-zinc-300" href="https://github.com/bhavesh1334" target="_blank" rel="noopener noreferrer">Bhavesh Chandrakar.</a> </p>
         </div>
       </div>
     </div>
