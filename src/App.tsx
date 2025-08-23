@@ -1,6 +1,6 @@
 import { useState, useEffect, useMemo } from "react";
 import { AnimatePresence } from "framer-motion";
-import { Layers, RefreshCw } from "lucide-react";
+import { RefreshCw } from "lucide-react";
 import { tokenize, TOKEN_TYPES } from "@/lib/tokenizer";
 import {
   buildEncoding,
@@ -52,7 +52,7 @@ export default function TokifyApp() {
 
   const [decodeIn, setDecodeIn] = useState("");
   const [decodeOut, setDecodeOut] = useState("");
-  const { theme, setTheme } = useTheme();
+  const { theme } = useTheme();
 
   const tokens = useMemo(() => tokenize(input), [input]);
   
